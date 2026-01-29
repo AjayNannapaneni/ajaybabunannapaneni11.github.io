@@ -1,75 +1,58 @@
-# Hi, I’m Ajay Babu Nannapaneni 👋
-*(Yes, I still think in pipelines.)*
+# Ajay Babu Nannapaneni
 
-**Software Engineer | AI/ML + LLM Systems | Data & Cloud | Game Development (Unity/C#)**  
-📍 Raleigh, NC (open to hybrid/remote)
+**Software Engineer | AI/ML & LLM Systems | Data & Cloud | Game Development (Unity/C#)**  
+📍 Raleigh, NC | Open to Hybrid & Remote
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-informational)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-informational)](https://YOUR_GITHUB_USERNAME.github.io)
-[![Email](https://img.shields.io/badge/Email-Reach%20out-informational)](mailto:YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/ajay-babu-nannapaneni-916479191) • 
+[Portfolio](https://ajaybabunannapaneni11.github.io) • 
+[Email](mailto:ajayvidya11@gmail.com)
 
 ---
 
-## About Me (Human Mode)
-I’m a **Software Engineer** who builds **production-ready systems** across:
-- **AI/ML & LLM integration** (RAG, automation, hinting agents, evaluation)
-- **Data engineering & dashboards** (clean pipelines → trusted insights)
+## About Me
+
+I am a Software Engineer focused on building **production-ready systems** across:
+
+- **AI/ML & LLM integration** (RAG pipelines, automation, evaluation)
+- **Data engineering & analytics** (clean pipelines → trusted dashboards)
 - **Cloud & DevOps** (APIs, deployments, CI/CD, scalable services)
 - **Game development** (Unity/C#, performance-focused gameplay systems)
 
-**Mission:** Build systems that save time, reduce errors, and ship reliably.
+**Focus:** Deliver systems that save time, reduce errors, and support real-world decision-making.
 
 ---
 
-## Tech I Work With (The Stack That Pays the Bills)
-**Languages:** `Python` `C#` `SQL` `JavaScript` `C++ (basics)`  
-**AI/LLMs:** RAG, Prompting, Tool-use, LangChain-style orchestration, Vector search  
-**Data:** ETL/ELT, analytics modeling, dashboards, automation  
-**Cloud/DevOps:** AWS, Docker, GitHub Actions, REST APIs  
-**Game Dev:** Unity, gameplay systems, performance tuning, debugging
+## Tech Stack
+
+**Languages:** Python, C#, SQL, JavaScript, C++ (basic)  
+**AI / ML:** LLM integration, RAG, prompt engineering, automation  
+**Data:** ETL/ELT, analytics modeling, dashboards  
+**Cloud / DevOps:** AWS, Docker, GitHub Actions, REST APIs  
+**Game Dev:** Unity, gameplay systems, performance optimization
 
 ---
 
-## Featured Projects (Selected Highlights)
-### 🚦 Transportation Safety Analytics (AI + Dashboards)
-- Built data workflows and dashboards for crash analytics and safety insights  
-- Automated cleaning/typing patterns to reduce manual effort and improve consistency  
-- Delivered decision-ready visuals for stakeholders
+## Selected Projects
 
-### 🤖 GenAI / LLM Assistant for Reporting & Workflows
-- Designed an assistant that answers questions from structured + unstructured sources  
-- Emphasis on reliability: citations/traceability, formatting, and robust prompts  
-- Integrated via API patterns for real usage
+### Transportation Safety Analytics (AI + Data)
+- Built automated data pipelines and dashboards for crash and safety analysis
+- Reduced manual data processing and improved data consistency
+- Delivered decision-ready insights for engineering and planning teams
 
-### 🚗 Computer Vision: Vehicle Detection & Tracking
-- Worked with detection + tracking pipelines (e.g., YOLO + tracking approach)
-- Focused on measurable accuracy and stable tracking behavior in real scenes
+### GenAI / LLM Assistant
+- Designed an LLM-powered assistant to query structured and unstructured data
+- Focused on reliability, traceability, and clean formatted outputs
+- Integrated via APIs for real-world usage
 
-### 🎰 Slot Game Development (Unity/C#)
-- Built/ported regulated casino slot games with strong attention to quality, performance, and compliance
-- Implemented gameplay logic, UI flows, feature integration, and debugging for production releases
+### Computer Vision – Vehicle Detection & Tracking
+- Implemented detection and tracking pipelines for traffic scenes
+- Improved tracking stability and measurable accuracy
 
----
-
-## GitHub Stats Considered Necessary 😄
-![Ajay’s GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&rank_icon=github)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
+### Slot Game Development (Unity / C#)
+- Developed and ported regulated casino slot games
+- Implemented gameplay logic, UI flows, and production-grade debugging
 
 ---
-
-## GitHub Commit Snake (Mandatory Fun)
-![snake gif](https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/blob/output/github-contribution-grid-snake.svg)
-
----
-
-## Connect With Me
-- LinkedIn: YOUR_LINKEDIN_URL  
-- Portfolio: https://YOUR_GITHUB_USERNAME.github.io  
-- Email: YOUR_EMAIL
-
-> “I care less about flashy features and more about whether it saves time, reduces confusion, and ships cleanly.”
 
 ## GitHub Activity
-![Ajay’s GitHub stats](https://github-readme-stats.vercel.app/api?username=ajaybabunannapaneni11&show_icons=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajaybabunannapaneni11&layout=compact)
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AjayNannapaneni&show_icons=true&rank_icon=github)
