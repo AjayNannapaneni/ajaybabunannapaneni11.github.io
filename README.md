@@ -68,3 +68,8 @@ I’m a **Software Engineer** who builds **production-ready systems** across:
 - Email: YOUR_EMAIL
 
 > “I care less about flashy features and more about whether it saves time, reduces confusion, and ships cleanly.”
+
+## GitHub Activity
+![Ajay’s GitHub stats](https://github-readme-stats.vercel.app/api?username=ajaybabunannapaneni11&show_icons=true&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajaybabunannapaneni11&layout=compact)
+
